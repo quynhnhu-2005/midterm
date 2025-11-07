@@ -1,0 +1,87 @@
+{
+  "phones": {
+    "phone-1": {
+      "id": "phone-1",
+      "ten": "iPhone 15 Pro Max",
+      "phanLoai": "Flagship",
+      "gia": 29990000,
+      "imageUrl": ""
+    },
+    "phone-2": {
+      "id": "phone-2",
+      "ten": "Samsung Galaxy S24 Ultra",
+      "phanLoai": "Flagship",
+      "gia": 27990000,
+      "imageUrl": ""
+    },
+    "phone-3": {
+      "id": "phone-3",
+      "ten": "Xiaomi 14 Pro",
+      "phanLoai": "Flagship",
+      "gia": 19990000,
+      "imageUrl": ""
+    },
+    "phone-4": {
+      "id": "phone-4",
+      "ten": "OPPO Find X7",
+      "phanLoai": "Flagship",
+      "gia": 18990000,
+      "imageUrl": ""
+    },
+    "phone-5": {
+      "id": "phone-5",
+      "ten": "Vivo X100 Pro",
+      "phanLoai": "Flagship",
+      "gia": 22990000,
+      "imageUrl": ""
+    },
+    "phone-6": {
+      "id": "phone-6",
+      "ten": "iPhone 14",
+      "phanLoai": "Mid-range",
+      "gia": 18990000,
+      "imageUrl": ""
+    },
+    "phone-7": {
+      "id": "phone-7",
+      "ten": "Samsung Galaxy A54",
+      "phanLoai": "Mid-range",
+      "gia": 9990000,
+      "imageUrl": ""
+    },
+    "phone-8": {
+      "id": "phone-8",
+      "ten": "Xiaomi Redmi Note 13 Pro",
+      "phanLoai": "Mid-range",
+      "gia": 7990000,
+      "imageUrl": ""
+    },
+    "phone-9": {
+      "id": "phone-9",
+      "ten": "OPPO Reno 11",
+      "phanLoai": "Mid-range",
+      "gia": 8990000,
+      "imageUrl": ""
+    },
+    "phone-10": {
+      "id": "phone-10",
+      "ten": "Samsung Galaxy A15",
+      "phanLoai": "Budget",
+      "gia": 4990000,
+      "imageUrl": ""
+    }
+  },
+  "users": {
+    "admin-user": {
+      "uid": "admin-uid",
+      "email": "admin@example.com",
+      "role": "admin"
+    },
+    "normal-user": {
+      "uid": "user-uid",
+      "email": "user@example.com",
+      "role": "user"
+    }
+  }
+}
+

@@ -1,0 +1,86 @@
+{
+  "project_info": {
+    "project_number": "995514474025",
+    "project_id": "midterm-b6a0c",
+    "storage_bucket": "midterm-b6a0c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995514474025:android:ed1fdecfd8626d24890638",
+        "android_client_info": {
+          "package_name": "com.example.noteapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAkAsQhPMQKTmQC7xh6clVf-pfQ3wwkEE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995514474025:android:5f875bbe18596c76890638",
+        "android_client_info": {
+          "package_name": "com.example.phonemanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAkAsQhPMQKTmQC7xh6clVf-pfQ3wwkEE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995514474025:android:5459821fadf2c484890638",
+        "android_client_info": {
+          "package_name": "com.midterm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAkAsQhPMQKTmQC7xh6clVf-pfQ3wwkEE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995514474025:android:8874b37892efcca2890638",
+        "android_client_info": {
+          "package_name": "con.example.noteapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAkAsQhPMQKTmQC7xh6clVf-pfQ3wwkEE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
